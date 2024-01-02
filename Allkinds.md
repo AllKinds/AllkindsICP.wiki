@@ -26,4 +26,14 @@ When we meet new people we start with asking questions. Upon answers we understa
 * Allkinds calculates the cohesion score between any users(accounts) as a percentage of the same answers to the same questions weighted upon importances for indicated by every person.
 
 # What
-Allkinds is web3 composable protocol built on the [Internet Computer](https://internetcomputer.org/).
+Allkinds is web3 composable protocol and a dapp built on the [Internet Computer](https://internetcomputer.org/).
+At the core components of the protocol is what we call Digital Personality Identity.
+
+## Digital Personality Identity
+When we talk about digital identities in the web3 world in most cases we think about something like KYC, maybe your digital signature, medical records, working history, some badges, achievements, confirmations on having completed something and so on.
+Digital Personality Identity (DPI)
+As users ask and answer questions, they construct their profiles by creating and
+marking up data. Each profile becomes unique since the importance assigned to each question can vary widely. This
+personalized marked-up dataset represents the primary asset of both the user and the system.
+Users have the ability to review, modify, or delete their profiles. They can update their answers, adjust the importance
+assigned to questions, and add new questions as well.
