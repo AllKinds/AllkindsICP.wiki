@@ -23,14 +23,24 @@ So while we cannot find a ready to use relationship what we can do is try to fin
 When we meet new people we start with asking questions. Upon answers we understand whether it makes sense to continue the relationship or not. On Allkinds it's quite the same: 
 * people can anonymously ask yes/no questions on topics they consider important
 * they answer their own questions and questions from people around indicating the importance of the every question
-* Allkinds calculates the cohesion score between any users(accounts) as a percentage of the same answers to the same questions weighted upon importances for indicated by every person.
-Basically people create and mark up data that characterises them as individuals with particular opinions, values.
+* Allkinds calculates the cohesion score between any users(accounts) as a percentage of the same answers to the same questions weighted upon importances for indicated by every person
+* So people can discover those who resonate more (or less), connect and eventually meet in person.
+
+The more questions are answered (and create) the more precise search on people is.
 
 # What
-Allkinds is web3 composable protocol and a dapp built on the [Internet Computer](https://internetcomputer.org/).
-At the core components of the protocol is what we call Digital Personality Identity.
+Allkinds is web3 social network dapp and a composable protocol built on the [Internet Computer](https://internetcomputer.org/).
+[Allkinds.xyz](https://allkinds.xyz) is a running MVP of the project.
+Allkinds allows people to discover like-minded people.
+
+## How it works, interface overview.
+The interface of Allkinds is quite simple. People can ask yes/now questions, respond to it and respond to the questions from other users.
+ 
+![Allkinds_screens](https://github.com/AllKinds/AllkindsICP/assets/66759698/7aa071b9-2cde-44bb-8d8a-49e3d3fa3bc8)
+
 
 ## Core ideas
+
 ### Digital Personality Identity
 When we talk about digital identities in the web3 world in most cases we think about something like KYC, maybe your digital signature, medical records, working history, some badges, achievements, confirmations on having completed something and so on.
 Digital Personality Identity (DPI) on other hand is totally about individual's opinions on different topics. It represents individual's values, interests and so on. 
@@ -41,8 +51,12 @@ Users have the ability to review, modify, or delete their profiles. They can upd
 assigned to questions, and add new questions as well.
 
 #### DPI with NLP
-Using NLP model the system can semantically understand questions and answers and create
-### Social graph idea
-## How it works, main features
+Using NLP model the system can semantically understand questions and answers and create and additional dimension of data for DPIs. 
+### DIPs for other entitites
+### Social graph
+### Messenger
+
+
+
 
 
