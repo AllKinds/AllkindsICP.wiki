@@ -193,7 +193,7 @@ _We are also looking for people who can help with this part of the project. Plea
 We are planning on issuing a (All)Kin(s) token. 
 As it was mentioned already essentially Kin coin is backed up a valuable asset - person's opinion on something. Allkinds members might be able to sell it in future as aggregate data preserving privacy if they decide so.
 
--We are absolutely looking for a help here. Please, reach out if you want to contribute.-
+_We are absolutely looking for a help here. Please, reach out if you want to contribute._
 
 ## Global vision
 It doesn't matter how many people will find and build a great relationship 20 or 20 million. Even one worths trying if it has a potential to make people truly happy.
@@ -207,9 +207,18 @@ Allkinds coin can be considered as a cryptocurrency where people mint it by crea
 
 
 ## Project
-
-
 ### Roadmap
+* Launch Allkinds.Teams with a few companies, get feedback - January
+* Demo and launch Allkinds.Tribes for the Dfinity Community and others, get feedback - January
+* Extend team to 5-6 people, develop mobile apps adding these features:
+** Messenger, notifications
+** Geolocation features
+** Invitation system
+** Fully working tokenomics
+** [SNS](https://internetcomputer.org/docs/current/developer-docs/integrations/sns/) ready
+* Launch SNS - June, 2024
+
+
 ### Github
 ### Team
 #### We are looking for a help
