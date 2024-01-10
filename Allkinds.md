@@ -19,22 +19,25 @@ So while we cannot find a ready to use relationship what we can do is try to fin
 
 ## Allkinds main mechanics
 When we meet new people we start with asking questions. Upon answers we understand whether it makes sense to continue the relationship or not. On Allkinds it's quite the same: 
-* people can anonymously ask yes/no questions on topics they consider important
-* they answer their own questions and questions from people around indicating the importance of the every question
+* People can anonymously ask yes/no questions on topics they consider important
+* They answer their own questions and questions from people around indicating the importance of every question
 * Allkinds calculates the cohesion score between any users(accounts) as a percentage of the same answers to the same questions weighted upon importances for indicated by every person
 * So people can discover those who resonate more (or less), connect and eventually meet in person.
 
-The more questions are answered (and create) the more precise search on people is.
+The more questions are answered the more precise search on people is.
 
 # What
 Allkinds is web3 social network dapp and a composable protocol built on the [Internet Computer](https://internetcomputer.org/).
 [Allkinds.xyz](https://allkinds.xyz) is a running MVP of the project.
-Allkinds allows people to discover like-minded people.
+> Allkinds allows individuals to discover like-minded people.
 
-## How it works, interface overview.
+## Product
+At the moment Allkinds implemented as webapp.
+
+### How it works, interface overview.
 The interface of Allkinds is quite simple. People find each other through this algorithm: 
-* People anonymously ask yes/now questions about what they consider matters 
-* They respond respond to their own questions and respond to the questions from people around
+* People anonymously ask yes/no questions about what they consider matters 
+* They answer their own questions and respond to the questions from people around
 * Allkinds calculates the cohesion between two individuals as a percentage of the same answers to the same questions weighted on importances from both individuals
 * Every individual can see the list of other members sorted by cohesion score and can connect with any member
 * Once connected two individuals can compare answers and learn a lot about each other
@@ -43,9 +46,9 @@ The interface of Allkinds is quite simple. People find each other through this a
 ![Allkinds_screens](https://github.com/AllKinds/AllkindsICP/assets/66759698/7aa071b9-2cde-44bb-8d8a-49e3d3fa3bc8)
 
 
-## Core ideas
+### Core ideas
 
-### Digital Personality Identity
+#### Digital Personality Identity
 When we talk about digital identities in the web3 world in most cases we think about something like KYC, maybe your digital signature, medical records, working history, some badges, achievements, confirmations on having completed something and so on.
 Digital Personality Identity (DPI) on other hand is totally about individual's opinions on different topics. It represents individual's values, interests, insights. It's personality. 
 
@@ -56,7 +59,7 @@ Users have the ability to review, modify, or delete their profiles. They can upd
 assigned to questions, and add new questions as well.
 What's more important - DPI profile can be compared against any other profile. Thus people can discover those who resonate more.
 
-#### DPI with NLP
+##### DPI with NLP
 Using NLP engine can enhance the system with this benefits:
 * by semantically understanding questions and answers we can create an additional dimension of data for DPIs thus making it even reacher
 * recommendation system for questions would allow giving people more relevant questions to their DPIs. It would also allow to eliminate duplicate questions
@@ -64,13 +67,13 @@ Using NLP engine can enhance the system with this benefits:
 
 There definitely will be more cases on how using ML algorithms can enhance the system.
 
-### DIPs for other entities
+#### DIPs for other entities
 As we resonate with some we also resonate with, for example, places. We like this particular cafe for something in it more than the other one. DIY bar with open mic is not the same as a pub where one can come and support it's local football team. A place can have it's own DPI that represents it's values and qualities and attract those people who resonate with this place.
 
 There are a few entities that we've been working already, but new ones are welcome in future.
 
 Any member of Allkinds can create the following entities:
-#### Allkinds.Teams
+##### Allkinds.Teams
 Team is a group of people united mostly on a business purpose. It can be a business, a startup, a department within a company and so on.
 > Allkinds.Teams allows team members see how they resonate with their colleagues and create more meaningful connections within the team. 
 These are the main characteristics of a Team:
@@ -81,7 +84,7 @@ These are the main characteristics of a Team:
 ** see the team common stats (number of members, questions, answers, connections)
 ** not create invites
 
-#### Allkinds.Tribes
+##### Allkinds.Tribes
 Tribe is an any group of people united by.. something. We all belong to different tribes. To our family, friends, basketball players we play on the same court and so on.
 > Allkinds.Tribes allows people within a group learn each other deeper.
 These are the main characteristics of a Tribe:
@@ -89,7 +92,7 @@ These are the main characteristics of a Tribe:
 * Tribe can not be owned, it's not administered/ other than by member
 * Tribe can not issue invites.
 
-#### Allkinds.Places
+##### Allkinds.Places
 A Place can be any physical entity with a geolocation that can be confirmed by the creator of a Place. It can be a cafeshop, hostel, bar, restaurant, a bench in the park, even a city.
 > Allkinds.Places allows people to discover Places that resonate with them more. Places at the same time get 'the right' audience.
 These are the main characteristics of a Place:
@@ -100,7 +103,7 @@ These are the main characteristics of a Place:
 * Place can create an Event
 * Place can issue invites.
 
-#### Allkinds.Events
+##### Allkinds.Events
 Event is a short event that happens in particular time at particular Place. It can be something like a conference, a hackathon, a coding boot camp, a gig, a fair-market, open air festival, you name it.
 > Allkinds.Events allows its members to discover and meet 'the right people' quickly. It also allows people to express themselves on the topic of the Event.
 These are the main characteristics of an Event:
@@ -111,8 +114,64 @@ These are the main characteristics of an Event:
 * Event can happen at a registered Place or have a proved geolocation
 * Event can issue invites.
 
-### Social graph
-### Messenger
+### Social graph features
+Once people discover each other and connect they need to start communicating. At the moment people provide any contact they want. 
+But definitely we want 
+#### Messenger
+#### Wallet
+
+### Tokenomics within the product
+> While interacting with the solution people can perform two type of actions:
+* add value to the system
+* use computational power of the system.
+
+The main purpose of the internal tokenomics is to build a sustainable solution. Maintaining the system requires resources. But people can also generate feasible assets that will increase overall all value of the system.
+
+##### Adding value
+###### Asking questions
+Questions on Allkinds is one of the most valuable assets. It represents what matters for a particular individual. It’s a meaningful piece of information created by a real human. 
+Asking a question requires a creative effort. It require selfs-reflection, contemplation, thinking.
+
+Thus every time a person asks a question he creates a valuable asset and mints a token. 
+
+###### Answering a question
+Once an individual answers a questions he expresses an opinion of a real person. Thus he creates a new valuable asset - personal opinion on a particular question and mints a token.
+
+###### Inviting a new member
+While opinions on questions expressed by even anonymised people are still valuable assets itself, what is the main driving power of the community is it’s people. By inviting a new person we bring a new creative force to the system, an individual that can create many new insights and connections. That’s of course should be rewarded (though maybe the number if invites should be limited - we are really looking for a help here - please get in touch if interested in helping).
+
+###### More opportunities
+While we can’t for-see how people will be able to contribute to the system in future we want to implement a composable protocol that will adopt when needed.
+
+
+##### Using the system resources
+Any time people interact with the system it requires some amount of resources. Here is a list of the most consuming operations that can be 'charged'. People can spend coins on:
+* Search operations
+* Create different entities (Place, Tribes, Events, etc.)
+* Use for indicating importance (these coins go to the author of the question)
+
+These operations are implemented at the moment:
+| Action | +/- Coins |
+| --- | --- |
+| Welcome bonus | +100 |
+| Create a question | +50 |
+| Answer a question | +5 |
+| Indicate importance | Importance |
+
+
+
+### Protocol
+
+## Project
+### DAO
+### Kin token
+We are planning on issuing a (All)Kin(s) token. Kin is interesting word. 
+
+One of the main characteristics of our token is that it’s essentially backed by meaningful information, data - the opinions of real people expressed through questions and answers. In future this information can be a demanded valuable asset for third parties (data-brokers, retailers, etc.). Allkinds users might be able to sell it if they decide so.
+We are open to suggestions on the total number of coins to be issued and the structure of their distribution.
+### Roadmap
+### Github
+### Team
 
 
 
