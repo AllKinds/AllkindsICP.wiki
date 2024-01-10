@@ -2,7 +2,8 @@
 We believe that having good meaningful relationships is what makes people happy. 
 Allkinds project aims to help people get closer to each other. We want to see the world with more meaningful deep connections, more happy people.
 
-# How
+<details>
+<summary># How</summary>
 ## Meaningful relationships
 Well. It's a tricky question how to find a meaningful relationship. It's also not obvious what we mean by saying 'meaningful relationship'.
 
@@ -23,7 +24,7 @@ When we meet new people we start with asking questions. Upon answers we understa
 * So people can discover those who resonate more (or less), connect and eventually meet in person.
 
 The more questions are answered the more precise search on people is.
-
+<details>
 # What
 Allkinds is web3 social network dapp and a composable protocol built on the [Internet Computer](https://internetcomputer.org/).
 [Allkinds.xyz](https://allkinds.xyz) is a running MVP of the project.
