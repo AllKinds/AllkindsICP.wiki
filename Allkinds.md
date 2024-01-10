@@ -30,7 +30,7 @@ Allkinds is web3 social network dapp and a composable protocol built on the [Int
 > Allkinds allows individuals to discover like-minded people.
 
 ## Product
-At the moment Allkinds implemented as webapp.
+At the moment Allkinds implemented as a webapp.
 
 ### How it works, interface overview.
 The interface of Allkinds is quite simple. People find each other through this algorithm: 
@@ -133,7 +133,10 @@ Geolocation features open a set of great features for it:
 * Allkinds will reward members for meeting in the real world
 * It enables Places entity.
 
+### Proposals
+While building a solution for people we want them to be able to shape it. This can be implemented through proposals where people create them and vote. In case of Allkinds the interface with questions can make it more accessable for people. (TBD).
 
+_We are looking for a help regarding this topic. Please reach out if you would like to contribute._
 
 ### Tokenomics within the product
 > While interacting with the solution people can perform two type of actions:
@@ -173,10 +176,24 @@ These operations are implemented at the moment:
 | Answer a question | +5 |
 | Indicate importance | Importance |
 
-
-
 ### Protocol
-The 
+We see Allkinds also as a protocol that is accessible by external services. Whether it's cohesion between you and a company on LinkedIn, between two Tinder users or a cohesion within a tribe of a crypto startup - Allkinds adds a new angle - cohesion in terms of personal values.
+
+We see these main features for the protocol:
+* registration/authentication with Allkinds account (based on the [the Internet Identity](https://identity.ic0.app/))
+* maintaining DPIs with its social graph
+* accessibility of DPIs through API
+* composable architecture.
+
+### DAO
+We see Allkinds a pure DAO owned and managed by it's members.
+_We are also looking for people who can help with this part of the project. Please, reach out._
+
+### Kin token
+We are planning on issuing a (All)Kin(s) token. 
+As it was mentioned already essentially Kin coin is backed up a valuable asset - person's opinion on something. Allkinds members might be able to sell it in future as aggregate data preserving privacy if they decide so.
+
+-We are absolutely looking for a help here. Please, reach out if you want to contribute.-
 
 ## Global vision
 It doesn't matter how many people will find and build a great relationship 20 or 20 million. Even one worths trying if it has a potential to make people truly happy.
@@ -188,13 +205,10 @@ Allkinds aims to be a self-sustainable not for a profit platform owned and manag
 
 Allkinds coin can be considered as a cryptocurrency where people mint it by creating valuable pieces of information. They can also freely exchange coins between each other.
 
-## Project
-### DAO
-### Kin token
-We are planning on issuing a (All)Kin(s) token. Kin is interesting word. 
 
-One of the main characteristics of our token is that it’s essentially backed by meaningful information, data - the opinions of real people expressed through questions and answers. In future this information can be a demanded valuable asset for third parties (data-brokers, retailers, etc.). Allkinds users might be able to sell it if they decide so.
-We are open to suggestions on the total number of coins to be issued and the structure of their distribution.
+## Project
+
+
 ### Roadmap
 ### Github
 ### Team
