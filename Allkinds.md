@@ -1,5 +1,3 @@
->Think about this for a second. Let's say there are 20 thousand people around you within 5 kilometers circle. Imagine that there is one person somewhere that resonates with you in terms of values not 100%, but more than anyone else. Would you like to meet this person?
-
 # Why
 We believe that having good meaningful relationships is what makes people happy. 
 Allkinds project aims to help people get closer to each other. We want to see the world with more meaningful deep connections, more happy people.
@@ -8,7 +6,7 @@ Allkinds project aims to help people get closer to each other. We want to see th
 ## Meaningful relationships
 Well. It's a tricky question how to find a meaningful relationship. It's also not obvious what we mean by saying 'meaningful relationship'.
 
-We consider a relationship meaningful when it follows the following assumptions:
+We consider a few assumptions while talking about such relationships:
 
 * We assume that as much people contribute into a relationship - as deep and meaningful it will be. We think that relationships cannot be found, they can be build. Build by exchanging time, energy, putting efforts, contributing and receiving. It takes time too.
 * We also assume that we have more chances to build a lasting relationship with some people more than with others. Yes, we like to learn new things, but the more people have in common (similar values, interests, cultural settings, etc.) the more chances to build a meaningful relationship
@@ -161,6 +159,17 @@ These operations are implemented at the moment:
 
 
 ### Protocol
+The 
+
+## Global vision
+It doesn't matter how many people will find and build a great relationship 20 or 20 million. Even one worths trying if it has a potential to make people truly happy.
+
+Ultimately Allkinds introduces a new standard of data about people - its' personality.
+We see the world where more and more people maintains his own Digital Personality Identity profile and applies it whenever the cohesion in terms of values is essential.
+
+Allkinds aims to be a self-sustainable not for a profit platform owned and managed by its members.
+
+Allkinds coin can be considered as a cryptocurrency where people mint it by creating valuable pieces of information. They can also freely exchange coins between each other.
 
 ## Project
 ### DAO
@@ -172,6 +181,8 @@ We are open to suggestions on the total number of coins to be issued and the str
 ### Roadmap
 ### Github
 ### Team
+#### We are looking for a help
+
 
 
 
