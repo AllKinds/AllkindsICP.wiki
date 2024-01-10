@@ -65,12 +65,13 @@ Using NLP engine can enhance the system with this benefits:
 
 There definitely will be more cases on how using ML algorithms can enhance the system.
 
-#### DIPs for other entities
+#### DPIs for other entities
 As we resonate with some we also resonate with, for example, places. We like this particular cafe for something in it more than the other one. DIY bar with open mic is not the same as a pub where one can come and support it's local football team. A place can have it's own DPI that represents it's values and qualities and attract those people who resonate with this place.
 
 There are a few entities that we've been working already, but new ones are welcome in future.
 
 Any member of Allkinds can create the following entities:
+
 ##### Allkinds.Teams
 Team is a group of people united mostly on a business purpose. It can be a business, a startup, a department within a company and so on.
 > Allkinds.Teams allows team members see how they resonate with their colleagues and create more meaningful connections within the team. 
@@ -113,21 +114,37 @@ These are the main characteristics of an Event:
 * Event can issue invites.
 
 ### Social graph features
-Once people discover each other and connect they need to start communicating. At the moment people provide any contact they want. 
-But definitely we want 
-#### Messenger
+Once people discover each other and connect they need a way to communicate. At the current MVP members provide any contact they want. 
+For the nearest future we consider these the main necessary features:
+
+#### Messenger 
+Probably you have already a few messengers. What you might experience is that the most of it are too 'noisy' with different contacts, channels, groups, etc.
+Allkinds can provide a fully distributed secure messenger with your meaningful and trustful connections only.
+
 #### Wallet
+While all members of Allkinds mint Kins by asking and answering questions they should be also able to freely transfer it to any other member. Thus the Wallet allows to send and receive coins to and from any members and interact with other wallets, etc.
+
+#### Geolocation
+Allkinds aims to help people meet each other in the real world.
+Geolocation features open a set of great features for it:
+* Questions should be sorted on locations or their authors
+* Members can share their locations
+* It enables discovering new connections in the real world
+* Allkinds will reward members for meeting in the real world
+* It enables Places entity.
+
+
 
 ### Tokenomics within the product
 > While interacting with the solution people can perform two type of actions:
 * add value to the system
 * use computational power of the system.
 
-The main purpose of the internal tokenomics is to build a sustainable solution. Maintaining the system requires resources. But people can also generate feasible assets that will increase overall all value of the system.
+The main purpose of the internal tokenomics is to build a sustainable solution.
 
 ##### Adding value
 ###### Asking questions
-Questions on Allkinds is one of the most valuable assets. It represents what matters for a particular individual. It’s a meaningful piece of information created by a real human. 
+Questions on Allkinds are one of the most valuable assets. It represents what matters for a particular individual. It’s a meaningful piece of information created by a real human. 
 Asking a question requires a creative effort. It require selfs-reflection, contemplation, thinking.
 
 Thus every time a person asks a question he creates a valuable asset and mints a token. 
