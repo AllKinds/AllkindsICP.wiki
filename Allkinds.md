@@ -114,12 +114,22 @@ These are the main characteristics of an Event:
 * Event can issue invites.
 
 ### Social graph features
-Once people discover each other and connect they need a way to communicate. At the current MVP members provide any contact they want. 
+
 For the nearest future we consider these the main necessary features:
+
+#### Invitation system
+We plan to use invitation only system for Allkinds. 
+As for now we consider an invitation system with a limited number of invites every member has within a particular season. Once an invite is accepted the invitee gets a reward. Invites can be issued by people and Places.
+
+Invitation system might help with the following:
+* Increase the chances to build a community of early adopters that will be interested and engaged in shaping the future of the project
+* In general build a strong community
+* Organic growth is possible and welcome
+* It can reduce the amount of bots
 
 #### Messenger 
 Probably you have already a few messengers. What you might experience is that the most of it are too 'noisy' with different contacts, channels, groups, etc.
-Allkinds can provide a fully distributed secure messenger with your meaningful and trustful connections only.
+Allkinds can provide a fully distributed secure messenger with your meaningful and trustful connections only (at the current MVP members share any contact if they want).
 
 #### Wallet
 While all members of Allkinds mint Kins by asking and answering questions they should be also able to freely transfer it to any other member. Thus the Wallet allows to send and receive coins to and from any members and interact with other wallets, etc.
@@ -208,22 +218,50 @@ Allkinds coin can be considered as a cryptocurrency where people mint it by crea
 
 ## Project
 ### Roadmap
-* Launch Allkinds.Teams with a few companies, get feedback - January
-* Demo and launch Allkinds.Tribes for the Dfinity Community and others, get feedback - January
-* Extend team to 5-6 people, develop mobile apps adding these features:
+* Launch Allkinds.Teams with a few companies, get feedback - January, 2024
+* Demo and launch Allkinds.Tribes MVP for the Dfinity Community and others, get feedback - January-February, 2024
+* Extend core team to 5-6 people, develop mobile apps adding these features:
 ** Messenger, notifications
 ** Geolocation features
 ** Invitation system
 ** Fully working tokenomics
+** Proposals
 ** [SNS](https://internetcomputer.org/docs/current/developer-docs/integrations/sns/) ready
 * Launch SNS - June, 2024
-
+* Launch and promote Allkinds Season #1 through personal invites from the core team - June, 2024
+* Launch Allkinds Season #2 publicly - December, 2024
+* Launch Allkinds protocol - 2025
 
 ### Github
-### Team
+Here you can find the entire Allkinds code here: [https://github.com/AllKinds/AllkindsICP](https://github.com/AllKinds/AllkindsICP)
+
+### Core team
+At the moment Dima Matison and Martin Sigloch work on the project constantly. While Dima covers Product/UX/UI and CEO roles Martin codes the entire project.
+Denny Weiss helps the project as a mentor.
+There are few more people helping the project from time to time.
+
 #### We are looking for a help
+As there is a lot of great work ahead we are looking for more people to join the core team or help independently.
+Specifically these areas are very much needed:
+* Mobile developers
+* Motoko developers
+* UX/UI designer
+* Tokenomics designer
+* DAO consultant
+* Community manager
+* Copyrighter
+* Product Owner
+
+Please reach out to Dima: matison@gmail.com, telegram: dimatison
+
+# FAQ for Allkinds members
+<details>
+  <summary>Expand</summary>
+* How do I know that my answers will not get public?
+* Can I ask non yes/no questions?
 
 
+</details>
 
 
 
