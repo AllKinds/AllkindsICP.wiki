@@ -223,12 +223,12 @@ Allkinds coin can be considered as a cryptocurrency where people mint it by crea
 * Launch Allkinds.Teams with a few companies, get feedback - January, 2024
 * Demo and launch Allkinds.Tribes MVP for the Dfinity Community and others, get feedback - January-February, 2024
 * Extend core team to 5-6 people, develop mobile apps adding these features:
-** Messenger, notifications
-** Geolocation features
-** Invitation system
-** Fully working tokenomics
-** Proposals
-** [SNS](https://internetcomputer.org/docs/current/developer-docs/integrations/sns/) ready
+  * Messenger, notifications
+  *  Geolocation features
+  *  Invitation system
+  *  Fully working tokenomics
+  * Proposals
+  * [SNS](https://internetcomputer.org/docs/current/developer-docs/integrations/sns/) ready
 * Launch SNS - June, 2024
 * Launch and promote Allkinds Season #1 through personal invites from the core team - June, 2024
 * Launch Allkinds Season #2 publicly - December, 2024
