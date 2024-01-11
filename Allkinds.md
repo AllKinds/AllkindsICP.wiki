@@ -119,7 +119,7 @@ These are the main characteristics of an Event:
 
 ### Social graph features
 
-We consider these scope for the next iteration of Allkinds development:
+We consider this scope for the next iteration of Allkinds development:
 
 #### Invitation system
 We plan to implement an invitation-only system for Allkinds. Currently, we are considering a system with a limited number of invites available to each member within a specific season. Once an invite is accepted, the invitee receives a reward. Invites can be issued by both individuals, Places and Teams.
