@@ -36,14 +36,16 @@ Allkinds is web3 social network dapp and a composable protocol built on the [Int
 At the moment Allkinds implemented as a webapp.
 
 ### How it works, interface overview.
-The interface of Allkinds is quite simple. People find each other through this algorithm: 
-* People can anonymously ask yes/no questions on topics they consider important. 
-* They answer not only their own questions but also questions from others, indicating the importance of each question. 
-* Allkinds calculates the cohesion score between any users (accounts) as a percentage of shared answers to the same questions, weighted by the importance indicated by each person. 
-* This way, people can discover those who resonate more (or less), connect, and eventually meet in person."
+The interface of Allkinds is straightforward. People connect through the following algorithm:
+* Anonymously ask yes/no questions on topics they consider important.
+* Answer not only their own questions but also questions from others, indicating the importance of each question.
+* Allkinds calculates the cohesion score between any users (accounts) as a percentage of shared answers to the same questions, weighted by the importance indicated by each person.
+
+This way, people can discover those who resonate more (or less) and connect.
  
 ![Allkinds_screens](https://github.com/AllKinds/AllkindsICP/assets/66759698/7aa071b9-2cde-44bb-8d8a-49e3d3fa3bc8)
 
+When connected people can also compare their answers again each other thus learning a lot about each other.
 
 ### Core ideas
 
@@ -67,7 +69,8 @@ Using an NLP engine can enhance the system with these benefits:
 There definitely will be more cases on how using ML algorithms can enhance the system in future.
 
 #### DPIs for other entities
-As we resonate with some people more, we also resonate with, for example, places. We like this particular cafe for something in it more than the other one. A DIY bar with an open mic is not the same as a pub where one can come and support its local football team. A place can have its own DPI that represents its values and qualities and attracts those people who resonate with this place.
+As we resonate more with some people, we also resonate with places. For instance, we may prefer a particular cafe for something special about it compared to another. A DIY bar with an open mic is not the same as a pub where one can come and support its local football team. Each place can have its own DPI, representing its values and qualities, and attracting those who resonate with it.
+The DPI for an entity is calculated as the average of answers and importances of all its members.
 
 While we have already been working on a few entities, new ones are always welcome in the future.
 Any member of Allkinds can create the following entities:
