@@ -43,7 +43,7 @@ The interface of Allkinds is straightforward. People connect through the followi
 
 This way, people can discover those who resonate more (or less) and connect.
  
-![Allkinds_screens](https://github.com/AllKinds/AllkindsICP/assets/66759698/7aa071b9-2cde-44bb-8d8a-49e3d3fa3bc8)
+![screensAllkinds](https://github.com/AllKinds/AllkindsICP/assets/66759698/a52c0832-7518-42d8-85cd-848ac695c530)
 
 When connected people can also compare their answers again each other thus learning a lot about each other.
 
