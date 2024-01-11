@@ -256,9 +256,14 @@ Please reach out to Dima: matison@gmail.com, telegram: dimatison
 
 # FAQ for Allkinds members
 <details>
-  <summary>Expand</summary>
+<summary>Expand</summary>
 * How do I know that my answers will not get public?
-* Can I ask non yes/no questions?
+
+* Why yes/no questions only? Can I ask other types of questions?
+
+* What does Importance do?
+
+* Who moderates questions?
 
 
 </details>
