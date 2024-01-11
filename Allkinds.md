@@ -258,14 +258,11 @@ Please reach out to Dima: matison@gmail.com, telegram: dimatison
 <details>
 <summary>Expand</summary>
 * How do I know that my answers will not get public?
-
 * Why yes/no questions only? Can I ask other types of questions?
-
 * What does Importance do?
-
-* Who moderates questions?
-
-
+* What is Cohesion score?
+* How Allkinds moderates questions?
+* How do I report a question? What happens next?
 </details>
 
 
