@@ -81,9 +81,9 @@ These are the main characteristics of a Team:
 * It's not listed (private) and requires an invitation link to join
 * Created data (questions) 
 * Any team member can:
-** see aggregate stats on answers to the questions he responded to
-** see the team common stats (number of members, questions, answers, connections)
-** not create invites
+  * see aggregate stats on answers to the questions he responded to
+  * see the team common stats (number of members, questions, answers, connections)
+  * not create invites
 
 ##### Allkinds.Tribes
 Tribe is an any group of people united by.. something. We all belong to different tribes. To our family, friends, basketball players we play on the same court and so on.
@@ -160,7 +160,7 @@ The main purpose of the internal tokenomics is to build a sustainable solution.
 ##### Adding value
 ###### Asking questions
 Questions on Allkinds are one of the most valuable assets. It represents what matters for a particular individual. It’s a meaningful piece of information created by a real human. 
-Asking a question requires a creative effort. It require selfs-reflection, contemplation, thinking.
+Asking a question requires a creative effort. It require self-reflection, contemplation, thinking.
 
 Thus every time a person asks a question he creates a valuable asset and mints a token. 
 
