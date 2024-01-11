@@ -10,7 +10,7 @@ Before explaining How we can find meaningful relationships, let's ponder what su
 ## Meaningful relationships
 
 There are many aspects to consider in determining what makes a relationship deep and meaningful. We have taken into account the following assumptions:
-* A so-called 'ready-to-use' relationship cannot be found; it can only be built.
+* A relationship cannot be found; it can only be built.
 * We assume that the depth and meaningfulness of a relationship correspond to the amount of effort people invest in it—through the exchange of time, energy, efforts, contributions, and mutual reception. Building a meaningful relationship takes time.
 * Additionally, we assume that we have a greater chance of building a lasting relationship with some people compared to others. While we enjoy learning new things, having commonalities, such as similar values, interests, and cultural backgrounds, increases the likelihood of establishing a meaningful connection.
 * To make a relationship meaningful, honesty is crucial, both with ourselves and others.
