@@ -1,6 +1,8 @@
 # Why
 We believe that having good meaningful relationships is what makes people happy. 
-Allkinds project aims to help people get closer to each other. We want to see the world with more meaningful deep connections, more happy people.
+Allkinds aims to help people discover and build all kinds of meaningful relationships. 
+
+We want to see the world with more people having such connections.
 
 # How
 ## Meaningful relationships
