@@ -2,7 +2,7 @@
 We believe that having good meaningful relationships is what makes people happy. 
 Allkinds aims to help people discover and build all kinds of meaningful relationships. 
 
-We want to see the world with more people having such connections.
+We see the world with more people having such connections.
 
 # How
 Before explaining How we can find meaningful relationships, let's ponder what such a relationship is.
@@ -203,7 +203,7 @@ _We are also looking for people who can help with this part of the project. Plea
 
 ### Kin token
 We are planning on issuing a (All)Kin(s) token. 
-As it was mentioned already essentially Kin coin is backed up a valuable asset - person's opinion on something. Allkinds members might be able to sell it in future as aggregate data preserving privacy if they decide so.
+As it was mentioned already essentially Kin coin is backed up a valuable asset - people's opinion on different topics. Allkinds members might be able to sell it in future as aggregate data preserving privacy if they decide so.
 
 _We are absolutely looking for a help here. Please, reach out if you want to contribute._
 
@@ -224,9 +224,10 @@ Allkinds coin can be considered as a cryptocurrency where people mint it by crea
 * Demo and launch Allkinds.Tribes MVP for the Dfinity Community and others, get feedback - January-February, 2024
 * Extend core team to 5-6 people, develop mobile apps adding these features:
   * Messenger, notifications
-  *  Geolocation features
-  *  Invitation system
-  *  Fully working tokenomics
+  * Wallet
+  * Geolocation features
+  * Invitation system
+  * Fully working tokenomics
   * Proposals
   * [SNS](https://internetcomputer.org/docs/current/developer-docs/integrations/sns/) ready
 * Launch SNS - June, 2024
@@ -259,6 +260,7 @@ Please reach out to Dima: matison@gmail.com, telegram: dimatison
 # FAQ for Allkinds members
 <details>
 <summary>Expand</summary>
+* What is Internet Identity?
 * How do I know that my answers will not get public?
 * Why yes/no questions only? Can I ask other types of questions?
 * What does Importance do?
