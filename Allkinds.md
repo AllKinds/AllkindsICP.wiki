@@ -230,9 +230,9 @@ Allkinds coin can be considered as a cryptocurrency where people mint it by crea
   * Fully working tokenomics
   * Proposals
   * [SNS](https://internetcomputer.org/docs/current/developer-docs/integrations/sns/) ready
-* Launch SNS - June, 2024
+
 * Launch and promote Allkinds Season #1 through personal invites from the core team - June, 2024
-* Launch Allkinds Season #2 publicly - December, 2024
+* Launch Allkinds Season #2 publicly with SNS - December, 2024
 * Launch Allkinds protocol - 2025
 
 ### Github
