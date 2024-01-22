@@ -238,6 +238,42 @@ Allkinds coin can be considered as a cryptocurrency where people mint it by crea
 ### Github
 Here you can find the entire Allkinds code here: [https://github.com/AllKinds/AllkindsICP](https://github.com/AllKinds/AllkindsICP)
 
+### Current Development
+We've been developing the second version of Allkinds. We've received a $5K grant from Dfinity that includes these milestones:
+#### Milestone 1: Team member area
+* Complete rebuild of the frontend (stepping away from SvelteKit, eliminating technical debt)
+* Implementing a new UX/UI
+* Team members area:
+  * Landing and registration on the invitation link
+  * Implementation of a new navigation, removing ‘traditional’ menu
+  * Change ‘Search for people’ screen to a sorted by a cohesion score list of all team members. Adding statuses for invitations, etc.
+  * Changes in the ‘My contacts’ screen
+  * Changes in the ‘My profile’ (including feature to review, re-answer, skip questions)
+  * Complete redesign of the ‘My settings’ screen
+* Implementation of the ‘Team’ screen including:
+    * General statistics:
+      * number of questions created
+      * number of answers
+      * number of team members
+      * number of connections created
+   * Statistics on answers for every question + sorting by overall
+      * importance / My importance
+
+#### Milestone 2. Admin area, general features
+* Landing screen
+* ‘Register a team’ screen
+* Admin registration screen
+* ‘Team profile’ screen
+* ‘Manage questions’ screen
+* ‘Manage Team members’ screen
+* ‘Team Settings’ screen
+* General features/mechanisms
+  * Handling long operations with ‘loaders’
+  * Errors/exceptions friendly handling
+  * Gather statistics on how many cycles a single team with a specific amount of members use
+  * Implement a custom domain name.
+
+
 ### Core team
 At the moment Dima Matison and Martin Sigloch work on the project constantly. While Dima covers Product/UX/UI and CEO roles Martin codes the entire project.
 Denny Weiss helps the project as a mentor.
