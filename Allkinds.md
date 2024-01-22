@@ -4,6 +4,9 @@ Allkinds aims to help people discover and build all kinds of meaningful relation
 
 We see the world with more people having such connections.
 
+Please see this inspiring video from Dr. Waldinger on the problem:
+[How loneliness is killing us, according to a Harvard professor | Robert Waldinger](https://youtu.be/JxbYPk1MIyw)
+
 # How
 Before explaining How we can find meaningful relationships, let's ponder what such a relationship is.
 
