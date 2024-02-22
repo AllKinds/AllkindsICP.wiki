@@ -10,19 +10,25 @@ We see the world with more people having such connections.
 # Problem
 Despite the presence of numerous solutions in the market, the issue of loneliness is worsening. Having a Facebook 'friend' does not equate to having a genuine friend, and Tinder-like matches often fail to lead to sustainable relationships. People spend too much time on social media and dating services, yet they only establish shallow connections. As a result, around one third of the global population considers themselves either lonely, left out, or lacking meaningful relationships.
 
-While these solutions fail:
-- people match on shallow artificial factors (like movies, travelling, etc.)
-- people show off their best versions online
+Among the most common issues why these solutions fail are:
+- people match on shallow artificial factors (like movies, travelling, etc.) or images that don't a lot about person
+- people show off their best versions online (people afraid to be judged)
 - people are afraid to speak up freely on sensitive topics
-- people don't trust the existing solutions in terms of privacy and keeping the data safe
-- these solutions are retention oriented and actually don't want to solve the problem - they loose users.
+- people don't trust the existing solutions in terms of privacy and keeping their data safe
+- these solutions are retention oriented and actually don't want to solve the problem.
 
 # Solution
-Allkinds is a web3 social network and a protocol. The current version is implemented as a webapp on the [Internet Computer](https://internetcomputer.org) platform.
+Allkinds is a web3 social network and a protocol. 
 
 On Allkinds people connect by anonymously asking and answering each other yes/no questions about what ever they consider important. Then people can discover those whose answers resonate the most and connect. Once connected people can compare their answers thus learning a lot about each other.
 
-Essentially people connect upon values expressed by themselves through questions in a private manner.
+Allkinds solution is implemented as a webapp on the [Internet Computer](https://internetcomputer.org) blockchain platform.
+We use blockchain technology to provide people with these features:
+- Decentralization guarantees the security of people's data and ensures that individuals own their data
+- We envision Allkinds as pure DAO when people own and govern the platform
+- It allows to issue Allkinds token and build a self-sustainable platform. 
+
+The currently running MVP solution can be found at [Allkinds.xyz](https://allkinds.xyz)
 
 ## Allkinds main mechanics
 
@@ -172,20 +178,20 @@ While interacting with the solution people can perform two type of actions:
 
 When ever people add value to the system they get rewards in coins.
 
-###### Asking questions
+- Asking questions
 
 Questions on Allkinds are among the most valuable assets, representing what matters to a particular individual. They are meaningful pieces of information created by real humans. Asking a question demands creative effort, involving self-reflection, contemplation, and thinking.
 
 Therefore, each time a person asks a question, it create a valuable asset and mint a token.
 
-###### Answering a question
+- Answering a question
 Once an individual answers a questions he expresses an opinion of a real person. Thus he creates a new valuable asset - personal opinion on a particular question and mints a token.
 
-###### Inviting a new member
+- Inviting a new member
 
 While opinions on questions expressed by anonymized individuals are valuable assets in themselves, the main driving force of the community is its people. Inviting a new person brings a new creative force to the system—an individual capable of generating fresh insights and connections. Of course, such contributions should be rewarded (although the number of invites may be limited)(TBD).
 
-###### More opportunities
+- More opportunities
 
 While we can't foresee how people will contribute to the system in the future, we aim to implement a composable protocol that can adapt as needed.
 
@@ -202,8 +208,8 @@ These operations are implemented at the moment:
 | Action | +/- Coins |
 | --- | --- |
 | Welcome bonus | +100 |
-| Create a question | +50 |
-| Answer a question | +5 |
+| Create a question | +5 |
+| Answer a question | +1 |
 | Indicate importance | Importance |
 
 ### Protocol
@@ -230,8 +236,6 @@ As it was mentioned already essentially Kin coin is backed up a valuable asset -
 _We are absolutely looking for a help here. Please, reach out if you want to contribute._
 
 ## Global vision
-It doesn't matter how many people will find and build a great relationship 20 or 20 million. Even one worths trying if it has a potential to make people truly happy.
-
 Ultimately Allkinds introduces a new standard of data about people - its' personality.
 We see the world where more and more people maintains his own Digital Personality Identity profile and applies it whenever the cohesion in terms of values is essential.
 
@@ -246,13 +250,14 @@ Allkinds coin can be considered as a cryptocurrency where people mint it by crea
 
 * Launch Allkinds.Teams with a few companies, get feedback - January, 2024
 * Demo and launch Allkinds.Tribes MVP for the Dfinity Community and others, get feedback - January-February, 2024
-* Extend core team to 5-6 people, develop mobile apps adding these features:
-  * Messenger, notifications
+* Extend core team to 5-6 people, develop mobile apps adding these features - March-June, 2024
+  * Mobile apps
+  * Messenger, push-notifications
   * Wallet
   * Geolocation features
   * Invitation system
   * Fully working tokenomics
-  * Proposals
+  * Proposals ready
   * [SNS](https://internetcomputer.org/docs/current/developer-docs/integrations/sns/) ready
 
 * Launch and promote Allkinds Season #1 through personal invites from the core team - June, 2024
@@ -267,7 +272,7 @@ Here you can find the entire Allkinds code here: [https://github.com/AllKinds/Al
 
 We've been developing the second version of Allkinds. We've received a $5K grant from Dfinity that includes these milestones:
 
-#### Milestone 1: Team member area
+#### Milestone 1: Team member area (completed and approved)
 
 * Complete rebuild of the frontend (stepping away from SvelteKit, eliminating technical debt)
 * Implementing a new UX/UI
@@ -287,7 +292,7 @@ We've been developing the second version of Allkinds. We've received a $5K grant
    * Statistics on answers for every question + sorting by overall
       * importance / My importance
 
-#### Milestone 2. Admin area, general features
+#### Milestone 2. Admin area, general features (completed)
 
 * Landing screen
 * ‘Register a team’ screen
@@ -321,40 +326,64 @@ Specifically these areas are very much needed:
 * Copyrighter
 * Product Owner
 
-Please reach out to Dima: matison@gmail.com, telegram: dimatison
+Please reach out to Dima: dima@allkinds.xyz, telegram: dimatison
 
 # FAQ for Allkinds members
 
 
 ## What is Internet Identity?
 
-Internet Identity is a login provider similar to "Login with Google", but it does not track you or give us personal information about you.
+Internet Identity is a login provider similar to "Login with Google", but it does not track you or give us personal information about you. Allkinds uses the Internet Identity for authenticating people.
 
 You can learn more about it at [internetcomputer.org/internet-identity](https://internetcomputer.org/internet-identity)
+
+## Shall I create a new Internet Identity?
+
+Yes. Create a new Internet Identity. If your device has a biometric scanner - choose Create a passcode and provide your finger scanner or faceid.
+
+## My phone doesn't have biometric scanners
+
+You can use pin code also.
 
 ## How do I know that my answers will not get public?
 
 You can check the source code that is running at [github.com/AllKinds/AllkindsICP](https://github.com/AllKinds/AllkindsICP).
 We also plan to move to a [DAO](#DAO).
 
-<!--
 ## Why yes/no questions only? Can I ask other types of questions?
+This format allows to compare people's answers and calculate the cohesion score. In future we might come to open questions too.
 
 ## What does Importance do?
+This reflects how important this question to you. The question with importance x2 equals two responded questions. x5 - 5 questions.
 
 ## What is Cohesion score?
+The cohesion score shows how you resonate with the person. The higher the score - the more in common you've got with this person. It calculates as a percentage of the same answers to the same questions. Importances of questions are being taken into account.
 
 ## How Allkinds moderates questions?
+At the moment it doesn't. We're planning to implement self-moderation system. People will be able to downvote and report questions.
 
-## How do I report a question? What happens next?
--->
+## What are Teams
+Teams are any groups of people. At the moment everyone can create a Team and invite other people to the team. Thus people can discover like-minded people within this team.
 
-## I have feedback or a question. How can I contact you?
+## Can I changed my previous answer
+Yes. Click on your nickname and at you profile you can respond to any question again.
 
-Please reach out to Dima
+## What is the balance?
+Balance reflects your contribution to the platform. You've got 100 coins welcome bonus. You earn +1 point for responding a question, and +5 for creating a question. Also when people increase importance of the questions you've created you get the same amount of coins (from 1 to 5). In future Allkinds coins will become a token. People will be able to exchange it or use on the platform.
 
-* email: [matison@gmail.com](mailto:matison@gmail.com)
-* telegram: [dimatison](https://t.em/dimatison)
+## How can I get in touch with someone?
+Find a person at Discover screen and get to his/her profile by clicking on its name. There you can request to connect with person. 
+
+## How do I see if someone requested to connect with me?
+Go to your contact list. There will be listed all incoming requests. You can accept or reject a request.
+
+## How many questions are there?
+You can see the total amount of questions within the group by clicking on the Team logo which leads to the Team info page.
+
+## How often new questions appear?
+New questions appear as people ask them. Depending on the size of the team it can be a few every day.
+
+
 
 
 
