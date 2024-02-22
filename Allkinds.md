@@ -1,28 +1,28 @@
 # Why
+> The stronger our relationships, the more likely we are to live happy, satisfying, and healthier lives.  
+> Dr.Robert Waldinger
 
-We believe that having good meaningful relationships is what makes people happy. 
+
 Allkinds aims to help people discover and build all kinds of meaningful relationships. 
-
 We see the world with more people having such connections.
 
-Please see this inspiring video from Dr. Waldinger on the problem:
-[How loneliness is killing us, according to a Harvard professor | Robert Waldinger](https://youtu.be/JxbYPk1MIyw)
 
-# How
+# Problem
+Despite the presence of numerous solutions in the market, the issue of loneliness is worsening. Having a Facebook 'friend' does not equate to having a genuine friend, and Tinder-like matches often fail to lead to sustainable relationships. People spend too much time on social media and dating services, yet they only establish shallow connections. As a result, around one third of the global population considers themselves either lonely, left out, or lacking meaningful relationships.
 
-Before explaining How we can find meaningful relationships, let's ponder what such a relationship is.
+While these solutions fail:
+- people match on shallow artificial factors (like movies, travelling, etc.)
+- people show off their best versions online
+- people are afraid to speak up freely on sensitive topics
+- people don't trust the existing solutions in terms of privacy and keeping the data safe
+- these solutions are retention oriented and actually don't want to solve the problem - they loose users.
 
-## Meaningful relationships
+# Solution
+Allkinds is a web3 social network and a protocol. The current version is implemented as a webapp on the [Internet Computer](https://internetcomputer.org) platform.
 
-There are many aspects to consider in determining what makes a relationship deep and meaningful. We have taken into account the following assumptions:
+On Allkinds people connect by anonymously asking and answering each other yes/no questions about what ever they consider important. Then people can discover those whose answers resonate the most and connect. Once connected people can compare their answers thus learning a lot about each other.
 
-* A relationship cannot be found; it can only be built.
-* We assume that the depth and meaningfulness of a relationship correspond to the amount of effort people invest in it—through the exchange of time, energy, efforts, contributions, and mutual reception. Building a meaningful relationship takes time.
-* Additionally, we assume that we have a greater chance of building a lasting relationship with some people compared to others. While we enjoy learning new things, having commonalities, such as similar values, interests, and cultural backgrounds, increases the likelihood of establishing a meaningful connection.
-* To make a relationship meaningful, honesty is crucial, both with ourselves and others.
-* In most cases, physical empathy is also required. It should be 'pleasant' to be around a person; there should be a 'click.'
-
-While we cannot find a ready-to-use relationship, what we can do is seek out candidates with higher chances of building such connections. Additionally, we can assist people in meeting in the real world, allowing them to assess whether that 'chemistry' is present.
+Essentially people connect upon values expressed by themselves through questions in a private manner.
 
 ## Allkinds main mechanics
 
@@ -34,34 +34,14 @@ When we meet new people, we begin by asking questions. Based on their answers, w
 * This way, people can discover those who resonate more (or less), connect, and eventually meet in person.
 
 The more questions are answered the more precise search on people is.
-
-# What
-
-Allkinds is web3 social network dapp and a composable protocol built on the [Internet Computer](https://internetcomputer.org/).
-[Allkinds.xyz](https://allkinds.xyz) is a running MVP of the project.
-> Allkinds allows individuals to discover like-minded people.
-
-## Product
-
-At the moment Allkinds implemented as a webapp.
-
-### How it works, interface overview.
-
-The interface of Allkinds is straightforward. People connect through the following algorithm:
-
-* Anonymously ask yes/no questions on topics they consider important.
-* Answer not only their own questions but also questions from others, indicating the importance of each question.
-* Allkinds calculates the cohesion score between any users (accounts) as a percentage of shared answers to the same questions, weighted by the importance indicated by each person.
-
-This way, people can discover those who resonate more (or less) and connect.
+When connected people can also compare their answers again each other thus learning a lot about each other.
  
 ![screensAllkinds](https://github.com/AllKinds/AllkindsICP/assets/66759698/a52c0832-7518-42d8-85cd-848ac695c530)
 
-When connected people can also compare their answers again each other thus learning a lot about each other.
 
-### Core ideas
+## Core ideas and key features
 
-#### Digital Personality Identity
+### Digital Personality Identity
 
 When we discuss digital identities in the web3 world, in most cases, we think about elements such as KYC, digital signatures, medical records, work history, badges, achievements, and confirmations of completed tasks, among others.
 
