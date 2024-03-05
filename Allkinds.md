@@ -253,6 +253,7 @@ Allkinds coin can be considered as a cryptocurrency where people mint it by crea
 * Extend core team to 5-6 people, develop mobile apps adding these features - March-June, 2024
   * Mobile apps
   * Messenger, push-notifications
+  * Tribes, Places, Events
   * Wallet
   * Geolocation features
   * Invitation system
