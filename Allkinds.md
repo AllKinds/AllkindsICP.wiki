@@ -327,7 +327,7 @@ Specifically these areas are very much needed:
 * Copyrighter
 * Product Owner
 
-Please reach out to Dima: dima@allkinds.xyz, telegram: dimatison
+Please reach out to Dima: dima@allkinds.xyz, telegram: cxdk66
 
 # FAQ for Allkinds members
 
